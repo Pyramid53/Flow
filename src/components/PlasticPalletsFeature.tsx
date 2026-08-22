@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowLeft, Sparkles, Droplets, ShieldCheck, ThermometerSnowflake, FileText, CheckCircle2 } from 'lucide-react';
+import imgPlasticPallets from '../assets/images/plastic_pallets_1787260436301.jpg';
 
 interface PlasticPalletsFeatureProps {
   onOpenQuoteModal: (productTitle?: string) => void;
@@ -30,7 +31,7 @@ export const PlasticPalletsFeature: React.FC<PlasticPalletsFeatureProps> = ({
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl group">
               <img
-                src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1200&q=85"
+                src={imgPlasticPallets}
                 alt="FLOW Heavy-Duty Blue and Black Plastic Pallets"
                 className="w-full h-[400px] sm:h-[500px] object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
                 referrerPolicy="no-referrer"

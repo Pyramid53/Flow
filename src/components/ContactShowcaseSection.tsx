@@ -1,5 +1,6 @@
 import React from 'react';
 import { Phone, MessageSquare, MapPin, Mail } from 'lucide-react';
+import imgUsedWooden from '../assets/images/used_wooden_pallets_1787260468898.jpg';
 
 export const ContactShowcaseSection: React.FC = () => {
   return (
@@ -7,7 +8,7 @@ export const ContactShowcaseSection: React.FC = () => {
       {/* Background Industrial Photography */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=85"
+          src={imgUsedWooden}
           alt="FLOW Industrial Pallets"
           className="w-full h-full object-cover object-center scale-105 opacity-30 filter brightness-90"
           referrerPolicy="no-referrer"

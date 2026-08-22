@@ -22,42 +22,36 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
       id: 'wooden-block',
       title: 'دكمة خشب',
       image: imgWoodenBlock,
-      fallbackImage: 'https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=800&q=80',
       data: PRODUCTS_DATA.find((p) => p.id === 'wooden-block') || PRODUCTS_DATA[2]
     },
     {
       id: 'wooden-used',
       title: 'بالتات خشب مستعملة',
       image: imgUsedWooden,
-      fallbackImage: 'https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=800&q=80',
       data: PRODUCTS_DATA.find((p) => p.id === 'wooden-used') || PRODUCTS_DATA[1]
     },
     {
       id: 'wooden-new',
       title: 'بالتات خشب جديدة',
       image: imgNewWooden,
-      fallbackImage: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
       data: PRODUCTS_DATA.find((p) => p.id === 'wooden-new') || PRODUCTS_DATA[0]
     },
     {
       id: 'compressed-pulp',
       title: 'دكمة تبن',
       image: imgCompressedPulp,
-      fallbackImage: 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=800&q=80',
       data: PRODUCTS_DATA.find((p) => p.id === 'compressed-pulp') || PRODUCTS_DATA[3]
     },
     {
       id: 'custom-pallets',
       title: 'بالتات حسب الطلب',
       image: imgCustomPallets,
-      fallbackImage: 'https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=800&q=80',
       data: PRODUCTS_DATA.find((p) => p.id === 'custom-pallets') || PRODUCTS_DATA[5]
     },
     {
       id: 'plastic-pallets',
       title: 'بالتات بلاستيك',
       image: imgPlasticPallets,
-      fallbackImage: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=800&q=80',
       data: PRODUCTS_DATA.find((p) => p.id === 'plastic-pallets') || PRODUCTS_DATA[4]
     }
   ];
@@ -91,12 +85,6 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
                 alt={item.title}
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 referrerPolicy="no-referrer"
-                onError={(e) => {
-                  const fallback = item.fallbackImage || 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=800&q=80';
-                  if (e.currentTarget.src !== fallback) {
-                    e.currentTarget.src = fallback;
-                  }
-                }}
               />
               
               {/* Subtle Dark Gradient Overlay */}

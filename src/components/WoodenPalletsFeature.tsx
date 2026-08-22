@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowLeft, CheckCircle2, Shield, Layers, Scale, Sparkles, FileText } from 'lucide-react';
+import imgWoodenBlock from '../assets/images/wooden_block_pallet_1787260425757.jpg';
 
 interface WoodenPalletsFeatureProps {
   onOpenQuoteModal: (productTitle?: string) => void;
@@ -81,7 +82,7 @@ export const WoodenPalletsFeature: React.FC<WoodenPalletsFeatureProps> = ({
           <div className="lg:col-span-6 order-1 lg:order-2">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
               <img
-                src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1200&q=85"
+                src={imgWoodenBlock}
                 alt="FLOW Wooden Pallets Close-up and Warehouse Stacking"
                 className="w-full h-[420px] sm:h-[520px] object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
                 referrerPolicy="no-referrer"

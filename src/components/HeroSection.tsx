@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowLeft, MessageSquare, Check, Eye } from 'lucide-react';
+import imgNewWooden from '../assets/images/new_wooden_pallets_1787260458446.jpg';
 
 interface HeroSectionProps {
   onExploreProducts: () => void;
@@ -16,7 +17,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       {/* Background Industrial Photography (Warehouse with pallets & forklift) */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=85"
+          src={imgNewWooden}
           alt="FLOW Industrial Pallets Warehouse"
           className="w-full h-full object-cover object-center scale-105 opacity-40 filter brightness-90"
           referrerPolicy="no-referrer"

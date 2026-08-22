@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowLeft, Check, Truck } from 'lucide-react';
 import { Logo } from './Logo';
+import imgCustomPallets from '../assets/images/custom_pallets_1787260446885.jpg';
 
 interface AboutSectionProps {
   onExploreProducts: () => void;
@@ -19,7 +20,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({
           {/* Left Column: Warehouse & Transport Real Visual with Branded Overlay */}
           <div className="lg:col-span-5 relative min-h-[300px] lg:min-h-[440px] overflow-hidden order-2 lg:order-1">
             <img
-              src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?auto=format&fit=crop&w=1200&q=85"
+              src={imgCustomPallets}
               alt="FLOW Industrial Headquarters and Logistics"
               className="w-full h-full object-cover object-center scale-105"
               referrerPolicy="no-referrer"

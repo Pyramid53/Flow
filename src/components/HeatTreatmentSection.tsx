@@ -1,5 +1,6 @@
 import React from 'react';
 import { Flame, ShieldCheck, Globe2, FileCheck, ArrowLeft, CheckCircle2 } from 'lucide-react';
+import imgNewWooden from '../assets/images/new_wooden_pallets_1787260458446.jpg';
 
 interface HeatTreatmentSectionProps {
   onOpenQuoteModal: (context?: string) => void;
@@ -16,7 +17,7 @@ export const HeatTreatmentSection: React.FC<HeatTreatmentSectionProps> = ({ onOp
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
               <img
-                src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85"
+                src={imgNewWooden}
                 alt="FLOW Wooden Pallets with Heat Treatment ISPM 15 Stamp"
                 className="w-full h-[400px] sm:h-[480px] object-cover group-hover:scale-105 transition-transform duration-700 opacity-90"
                 referrerPolicy="no-referrer"
